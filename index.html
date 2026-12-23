@@ -1,46 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
-<title>W3.CSS</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="css/style.css">
-<body class="w3-container">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid + Flexbox Framework</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-shell">
 
-<h1>Explore Cities</h1>
-<p>Discover three great European destinations.</p>
-<p>Very little changed here to save a new commit</p>
+  <!-- Navbar: Uses Flexbox for horizontal alignment -->
+  <header style="border-bottom: 1px solid #e2e8f0; padding-block: 1rem;">
+    <div class="container flex justify-between items-center flex-wrap">
+      <strong>BrandLogo</strong>
+      <nav class="flex">
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<div class="w3-grid-auto w3-gap">
+  <!-- Main Content -->
+  <main class="container" style="padding-block: 2rem;">
+    
+    <!-- 12-Column Asymmetric Layout (Sidebar + Main) -->
+    <section class="grid" style="margin-bottom: 3rem;">
+      <article class="md:col-8">
+        <h1>Main Content Area</h1>
+        <p>Spans 12 columns on mobile, and 8 columns on tablet/desktop.</p>
+      </article>
+      <aside class="md:col-4" style="background: #f8fafc; padding: 1rem;">
+        <h2>Sidebar</h2>
+        <p>Spans 12 columns on mobile, and 4 columns on tablet/desktop.</p>
+      </aside>
+    </section>
 
-<div class="w3-container w3-card">
-    <h2>London</h2>
-    <p>Explore one of the world's great cities.</p>
-    <p><a href="#london" class="w3-button w3-teal">Explore London</a></p>
-</div>
+    <!-- Auto-Responsive Card Grid + Flexbox Card Internals -->
+    <section class="grid-auto">
+      <div class="card">
+        <div class="card-body">
+          <h3>Card One</h3>
+          <p>Short text.</p>
+        </div>
+        <div class="card-footer flex justify-between items-center">
+          <span>$19.99</span>
+          <button>Buy</button>
+        </div>
+      </div>
 
-<div class="w3-container w3-card">
-  <h2>Paris</h2>
-  <p>Discover art, food, and architecture.</p>
-  <p><a href="#paris" class="w3-button w3-teal">Explore Paris</a></p>
-</div>
+      <div class="card">
+        <div class="card-body">
+          <h3>Card Two</h3>
+          <p>Much longer descriptive text that stretches the height of this card, yet the footer stays aligned with adjacent cards.</p>
+        </div>
+        <div class="card-footer flex justify-between items-center">
+          <span>$29.99</span>
+          <button>Buy</button>
+        </div>
+      </div>
+    </section>
 
-<div class="w3-container w3-card">
-  <h2>Rome</h2>
-  <p>Experience thousands of years of history.</p>
-  <p><a href="#rome" class="w3-button w3-teal">Explore Rome</a></p>
-</div>
-</div>
+  </main>
 
-<hr>
-<a id="london"></a>
-<h2>London</h2>
-<p>Start at Borough Market, then follow the Thames toward the South Bank.</p>
-<a id="paris"></a>
-<h2>Paris</h2>
-<p>Start with a neighborhood bakery, then take a walk beside the Seine.</p>
-<a id="rome"></a>
-<h2>Rome</h2>
-<p>Explore the historic center, then choose a cafe for a leisurely lunch.</p>
+  <!-- Sticky Footer -->
+  <footer style="background: #f1f5f9; padding-block: 1.5rem; text-align: center;">
+    <div class="container">
+      <p>&copy; 2026 Framework Demo</p>
+    </div>
+  </footer>
 
 </body>
 </html>
